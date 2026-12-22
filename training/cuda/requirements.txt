@@ -4,7 +4,7 @@
 # for the last fixable torch advisory. trl/peft/datasets/accelerate ride
 # along because transformers 5.x needs their current majors (uv-resolved set).
 torch==2.13.0
-transformers==5.14.1
+transformers==5.25.0
 trl==1.9.0
 peft==0.19.1
 datasets==5.0.0
